@@ -8,6 +8,7 @@
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { createFakeGladys } from '@gladysassistant/integration-sdk/testing';
 import { App } from '../src/app.js';
@@ -16,6 +17,8 @@ import { createdDevices, board } from './helpers/world.js';
 
 const SPEED = 100;
 const INTERVAL = 60_000;
+
+const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 
 test('real clock: reads at 0, the interval and twice the interval; timers bounded', async (t) => {
   const reads = [];
@@ -59,7 +62,7 @@ test('real clock: reads at 0, the interval and twice the interval; timers bounde
   const quiet = () => {};
   const app = new App({
     gladys,
-    version: '0.1.0',
+    version: pkg.version,
     // The requests of the app, sent to the local server instead.
     fetchImpl: (url, init) => {
       const local = new URL(url);

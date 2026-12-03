@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { DarwinError, boardUrl, faultCode, fetchBoard, retryAfterSeconds } from '../src/darwin.js';
 import { DEFAULT_API_URL, MAX_BODY_BYTES } from '../src/constants.js';
 import { KEY, board, fault, json } from './helpers/world.js';
@@ -15,7 +16,7 @@ const call = (respond, options = {}) => {
     {
       apiUrl: DEFAULT_API_URL,
       apiKey: KEY,
-      version: '0.1.0',
+      version: pkg.version,
       fetchImpl,
       timeoutMs: 100,
       ...options,
@@ -35,6 +36,8 @@ const codeOf = async (promise) => {
   }
 };
 
+const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+
 test('the request: the board URL, the key in x-apikey, JSON asked, the own User-Agent, no redirect', async () => {
   const { run, seen } = call(() => json(board()));
   const { json: body } = await run;
@@ -49,7 +52,7 @@ test('the request: the board URL, the key in x-apikey, JSON asked, the own User-
   assert.equal(init.headers.accept, 'application/json');
   assert.equal(
     init.headers['user-agent'],
-    'gladys-national-rail/0.1.0 (+https://github.com/LM1LC3N7/gladys-national-rail)',
+    `gladys-national-rail/${pkg.version} (+https://github.com/LM1LC3N7/gladys-national-rail)`,
   );
   assert.equal(init.redirect, 'error');
   assert.equal(boardUrl(DEFAULT_API_URL, { from: 'PAD', to: null }).includes('filterCrs'), false);
