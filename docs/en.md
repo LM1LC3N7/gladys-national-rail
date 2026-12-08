@@ -107,3 +107,5 @@ User-Agent (`gladys-national-rail/<version>`). Nothing else leaves your Gladys.
 
 Train data: National Rail Enquiries (Darwin), through the Rail Data Marketplace, under the terms you accept
 when you subscribe. Powered by National Rail Enquiries. The code of the integration is Apache-2.0.
+
+National Rail and its logo are trademarks of Train Information Services Limited (the double-arrow roundel belongs to the Department for Transport). This integration is unofficial and is not affiliated with, endorsed or sponsored by Train Information Services Limited.

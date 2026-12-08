@@ -27,3 +27,5 @@ npm run mutants     # mutation check of the guards (scripts/mutants.json), use m
 ```
 
 Licence: Apache-2.0 (see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+
+National Rail and its logo are trademarks of Train Information Services Limited (the double-arrow roundel belongs to the Department for Transport). This integration is unofficial and is not affiliated with, endorsed or sponsored by Train Information Services Limited.

@@ -2,6 +2,7 @@
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo from the header of https://www.nationalrail.co.uk/; owner TISL (Train Information Services Limited) read in https://www.nationalrail.co.uk/terms-and-conditions/ (logo is TISL's, roundel DfT's; only a general content clause, no logo ban); existing non-affiliation lines kept. The card hides part of the departure board, not the drawing's essentials.
 - 2026-11-10: **Rail Data Marketplace, not OpenLDBWS.** The OpenLDBWS SOAP service still answers, but its
   registration page answers 404 and nationalrail.co.uk/developers sends developers to the Rail Data
   Marketplace: a new user can only get a key there. v1 reads the RDM Live Departure Board

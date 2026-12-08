@@ -109,3 +109,5 @@ User-Agent (`gladys-national-rail/<version>`). Rien d’autre ne sort de votre G
 
 Données des trains : National Rail Enquiries (Darwin), par le Rail Data Marketplace, selon les conditions
 acceptées à l’abonnement. Powered by National Rail Enquiries. Le code de l’intégration est sous Apache-2.0.
+
+National Rail et son logo sont des marques de Train Information Services Limited (le rondeau à double flèche appartient au Department for Transport). Cette intégration est non officielle, sans lien avec Train Information Services Limited ni approuvée par Train Information Services Limited.

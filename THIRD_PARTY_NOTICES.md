@@ -20,3 +20,5 @@ Delivery Group) under the terms each user accepts when subscribing to the produc
 Attribution as asked by National Rail Enquiries: **Powered by National Rail Enquiries**. National Rail and
 National Rail Enquiries are trade marks of their owners; this integration is not affiliated with them and does
 not use their logos.
+
+National Rail and its logo are trademarks of Train Information Services Limited (the double-arrow roundel belongs to the Department for Transport). This integration is unofficial and is not affiliated with, endorsed or sponsored by Train Information Services Limited.
